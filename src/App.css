@@ -1,0 +1,64 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  background: rgb(10, 10, 25);
+  color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 50vh;
+}
+
+.Header{
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 10px;
+  background: rgb(9, 5, 26);
+}
+
+.Header p{
+font-size: 13px;
+text-align: center;
+color: rgb(181, 179, 176);
+}
+
+.Header h1{
+  font-size: 24px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-align: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.status{
+  margin: 0 auto;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-self: center;
+  padding: 8px;
+  margin-top: 6px;
+  background: rgb(127, 205, 10);
+  color: #000f;
+  width: 100%;
+  max-width: 300px;
+  text-align: center;
+  gap: 3px;
+}
+
+.status >h3{
+ letter-spacing: 2px;
+ font-size: 22px;
+ text-align: center;
+}
+
+.status >p{
+ text-align: center;
+ margin-right: 10%;
+ font-size: 16px;
+}
