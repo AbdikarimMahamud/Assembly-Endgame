@@ -5,8 +5,10 @@ import languages from './Languages'
 
 function App() {
 
-  const [currentWord,setCurrentWord]=React.useState("React")
+  const [currentWord,setCurrentWord]=React.useState("Reacts")
 const currentWordArray=[...currentWord.toUpperCase()]
+
+const letters='abcdefghijklmnopqrstuvwxyz'.split("")
 
   return (
     <>
@@ -30,6 +32,17 @@ const currentWordArray=[...currentWord.toUpperCase()]
      
     ))}
      </div>
+     <div className="keyboard">
+      {
+        letters.map((letter,index)=>(
+          <button
+          className='letter'
+          key={index}>{letter}</button>
+        )
+      )
+    }
+     </div>
+     <button className='newgame-btn'>New Game</button>
     </>
   )
 }

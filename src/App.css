@@ -10,7 +10,8 @@ body{
   display: flex;
   justify-content: center;
   align-items: center;
-  min-height: 20vh;
+  min-height: 10vh;
+
 }
 
 /* #root{
@@ -51,6 +52,7 @@ color: rgb(181, 179, 176);
   justify-self: center;
   padding: 8px;
   margin-top: 20px;
+  margin-bottom: 20px;
   background: rgb(127, 205, 10);
   color: #000f;
   width: 100%;
@@ -82,6 +84,7 @@ display: flex;
   justify-content: center;
   margin: 0 auto;
   margin-top: 20px;
+  margin-bottom: 20px;
   flex-wrap: wrap;
  
 
@@ -95,9 +98,10 @@ display: flex;
 
 .word-box{
   display: flex;
-  gap: 30px;
+  gap: 10px;
   text-align: center;
   margin-top: 20px;
+  margin-bottom: 20px;
   justify-content: center;
  
  
@@ -105,9 +109,63 @@ display: flex;
 
 .word{
   border-bottom: 1px solid #fff;
-  padding: 6px;
+  padding: 3px;
+  width: 30px;
   font-size: 20px;
   font-weight: 800;
   font-family: 'Courier New', Courier, monospace;
   background: rgb(37, 38, 76,0.8);
+}
+
+.keyboard{
+  display: flex;
+
+  width: 100%;
+  max-width: 300px;
+margin: 0 auto;
+  margin-top: 20px;
+  gap: 10px;
+  flex-wrap: wrap;
+justify-content: center;
+  text-align: center;
+  padding-top: 10px;
+  border-top: 1px solid rgb(38, 6, 135);
+}
+
+.letter{
+  width: 30px;
+  background: rgb(255, 221, 0);
+  color: #000f;
+  border: 1px solid #fff;
+  padding: 5px;
+  font-weight: 500;
+  font-family: Arial, Helvetica, sans-serif;
+  cursor:pointer;
+
+  &:active{
+
+background: hsl(51, 80%, 59%);
+color: #ffff;
+  }
+}
+
+
+
+::-webkit-scrollbar{
+  display: none;
+}
+
+.newgame-btn{
+  width: 160px;
+  padding: 6px;
+  display: flex;
+ text-align: center;
+ justify-content: center;
+  margin: 0 auto;
+   margin-top: 20px;
+   margin-bottom: 10px;
+   background: lightskyblue;
+   border-radius: 10px;
+   border: 1px solid ;
+
 }
