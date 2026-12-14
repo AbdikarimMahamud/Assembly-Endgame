@@ -10,8 +10,15 @@ body{
   display: flex;
   justify-content: center;
   align-items: center;
-  min-height: 50vh;
+  min-height: 20vh;
 }
+
+/* #root{
+  background-color: red;
+  padding: 20px;
+  width: 100%;
+  max-width: 600px;
+} */
 
 .Header{
   display: flex;
@@ -30,19 +37,20 @@ color: rgb(181, 179, 176);
 .Header h1{
   font-size: 24px;
   font-weight: 800;
+  margin-bottom: 10px;
   letter-spacing: 1px;
   text-align: center;
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
-.status{
+.game-status{
   margin: 0 auto;
   border-radius: 10px;
   display: flex;
   flex-direction: column;
   justify-self: center;
   padding: 8px;
-  margin-top: 6px;
+  margin-top: 20px;
   background: rgb(127, 205, 10);
   color: #000f;
   width: 100%;
@@ -51,14 +59,55 @@ color: rgb(181, 179, 176);
   gap: 3px;
 }
 
-.status >h3{
+.game-status >h3{
  letter-spacing: 2px;
- font-size: 22px;
+ font-weight: 900;
+ font-size: 20px;
  text-align: center;
 }
 
-.status >p{
+.game-status >p{
  text-align: center;
  margin-right: 10%;
  font-size: 16px;
+}
+
+.language-chips{
+
+display: flex;
+  
+  gap: 6px;
+  width: 100%;
+  max-width: 400px;
+  justify-content: center;
+  margin: 0 auto;
+  margin-top: 20px;
+  flex-wrap: wrap;
+ 
+
+}
+
+.language-chips button{
+  border: none;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+.word-box{
+  display: flex;
+  gap: 30px;
+  text-align: center;
+  margin-top: 20px;
+  justify-content: center;
+ 
+ 
+}
+
+.word{
+  border-bottom: 1px solid #fff;
+  padding: 6px;
+  font-size: 20px;
+  font-weight: 800;
+  font-family: 'Courier New', Courier, monospace;
+  background: rgb(37, 38, 76,0.8);
 }
