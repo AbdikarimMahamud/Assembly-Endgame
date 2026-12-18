@@ -5,10 +5,39 @@ import languages from './Languages'
 
 function App() {
 
-  const [currentWord,setCurrentWord]=React.useState("Reacts")
-const currentWordArray=[...currentWord.toUpperCase()]
+  const [currentWord,setCurrentWord]=React.useState("Python".split(""))
+ 
+  const letters='abcdefghijklmnopqrstuvwxyz'.split("")
+  const [guessedLetters,setGuessedLetters]=React.useState([])
 
-const letters='abcdefghijklmnopqrstuvwxyz'.split("")
+
+
+function addNewLetter(newLetter) {
+  setGuessedLetters((preGuessedLetters) =>
+    preGuessedLetters.includes(newLetter)
+      ? preGuessedLetters
+      : [...preGuessedLetters, newLetter]
+  )
+ 
+}
+
+function Keyboard(){
+ 
+  return(
+  letters.map((letter,index)=>{
+    const isGuessed=guessedLetters.includes(letter)
+    const isCorrect=isGuessed && currentWord.includes(letter)
+    const isWrong=isGuessed && !currentWord.includes(letter)
+    
+    return(
+          <button
+          onClick={()=>addNewLetter(letter)}
+          className='letter'
+          id={index}
+          key={index}>{letter.toUpperCase()}</button>
+  )}
+      ))
+    }
 
   return (
     <>
@@ -25,7 +54,7 @@ const letters='abcdefghijklmnopqrstuvwxyz'.split("")
       ))}
     </div>
      <div className="word-box">
-    {currentWordArray.map(letter=>(
+    {currentWord.map(letter=>(
      
        <span className='word'>{letter}</span>
      
@@ -33,14 +62,7 @@ const letters='abcdefghijklmnopqrstuvwxyz'.split("")
     ))}
      </div>
      <div className="keyboard">
-      {
-        letters.map((letter,index)=>(
-          <button
-          className='letter'
-          key={index}>{letter}</button>
-        )
-      )
-    }
+      <Keyboard/>
      </div>
      <button className='newgame-btn'>New Game</button>
     </>
